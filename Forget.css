@@ -1,0 +1,142 @@
+/* Base Styles */
+body {
+  background-color: #c8ced8;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.logo {
+  height: 130px;
+  margin: 30px auto; 
+  display: block; 
+}
+
+
+.forget-password-form {
+  text-align: center;
+  margin: 100px auto; /* Center the form */
+  max-width: 500px; 
+ 
+}
+
+
+.title {
+  font-size: 2.2rem;
+  color: #352f54;
+  margin-top: 80px;
+}
+
+
+.p {
+  font-size: 17px;
+  color: #413969;
+}
+
+
+.input-field {
+  text-align: center;
+  max-width: 360px;
+  width: 100%;
+  background-color: #b3b7d7de;
+  margin: 30px auto;  /* center*/
+  height: 55px;
+  border-radius: 55px;
+  display: grid;
+  grid-template-columns: 15% 85%;
+  padding: 0 0.4rem;
+  position: relative;
+}
+
+.input-field i {
+  text-align: center;
+  line-height: 55px;
+  color: #3c1e5d;
+  transition: 0.5s;
+  font-size: 1.1rem;
+}
+
+.input-field input {
+  background: none;
+  outline: none;
+  border: none;
+  line-height: 1;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #352f54;
+}
+
+.input-field input::placeholder {
+  color: #50585d;
+  font-weight: 500;
+}
+
+a{
+  text-decoration: none;
+}
+.continue {
+  border-radius: 30px;
+  padding: 10px;
+  margin: 20px auto; /* Center button */
+  width: 25%;
+  border: #352f54 solid;
+  font-size: 15px;
+  background-color: #f0f0f0;
+  color: #352f54;
+  text-decoration: none;
+  display: block;
+}
+
+.continue:hover {
+  color: #f0f0f0;
+  background-color: #352f54;
+  cursor: pointer;
+}
+
+
+.back {
+  padding: 10px;
+  text-decoration: none;
+  color: #352f54;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Adjust for tablets and smaller screens */
+@media (max-width: 768px) {
+  .title {
+      font-size: 1.8rem; /* Slightly smaller title */
+  }
+
+  .input-field {
+      max-width: 300px; /* Smaller width for input field */
+  }
+
+  .continue {
+      width: 40%; /* Increase width for easier tapping on mobile */
+  }
+}
+
+/* Adjust for smaller devices (like phones) */
+@media (max-width: 480px) {
+  .title {
+      font-size: 1.5rem; /* Reduce title size further */
+  }
+
+  .input-field {
+      max-width: 90%; /* Ensure the input field takes most of the screen */
+  }
+
+  .continue {
+      width: 80%; /* Full width for button */
+  }
+
+  .logo {
+      height: 80px; /* Smaller logo */
+  }
+
+  .forget-password-form {
+      margin: 50px auto; /* Reduce top margin */
+  }
+}

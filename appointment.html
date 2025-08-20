@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="appointment.css" rel="stylesheet">
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+   
+      
+    <title>Appointment</title>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="icons">
+
+            <a href="user.html" title="Home page ">     
+                <i class="fas fa-home"></i> 
+            </a>
+            <a href="Home.html" title="Home page ">
+                <i class="fas fa-bell"></i>
+                
+            </a>
+            <a href="Home.html" title="Home page ">
+                <i class="fas fa-cog"></i>
+                
+                
+            </a>
+            <a href="profile.html">
+        
+                <i class="fas fa-user-circle"></i>
+            </a>
+        </div>
+        
+    </div>
+    <div class="section">
+        <div class="header">
+
+            <h1>TimelyU</h1>
+            <p>Search Doctor,Make an Appointment</p>
+
+        </div>
+        
+        <div id="filter" class="filter">
+            <div  class="search-container div">
+                <label for="doctors" class="label">Search Doctor:</label>
+                  <input type="text" id="search" placeholder="Search...">
+                  <!-- <button onclick="performSearch()">Search</button> -->
+                </div>
+            <div class="div">
+                <label for="College">Choose College :</label>
+                <select id="College" name="College" onchange="filterDepartments()">
+                    <option value="" disabled selected>Select a College</option>
+                    <option value="it">Information Technology</option>
+                    <option value="business">Business and Finance</option>
+                    <option value="religion">Fundamentals of Religion</option>
+                    <option value="education">Educational Sciences</option>
+                    <option value="arts">Islamic Arts and Architecture</option>
+                    <option value="humanities">Arts</option>
+                  </select>
+                  
+            </div>
+            <div class="div">
+                
+               <label for="Department">Choose Department:</label>
+                <select id="Department" name="Department" onchange="filterMajors()">
+                    <option value="" disabled selected>Select a Department</option>
+                </select>
+            </div>
+            <div class="div">
+
+                <label for="majors">Choose Major:</label>
+                <select id="majors" name="majors">
+                    <option value="" disabled selected>Select a Major</option>
+                    <option value=""></option>
+                    <option value=""></option>
+                    <option value=""></option>
+                </select>
+            </div>
+               
+                </div>
+    </div>
+     
+    
+
+
+<!--  Cards -->
+  <div class="doctors">
+
+      <section class="cards-section">
+          <div class="container">
+             <!-- card 1 -->
+              <div class="card">
+                <div class="card-content">
+                    <div class="avatar">
+                        <img src="man-pic.svg" alt="Avatar">
+                    </div>
+                    <div class="name-profession">
+                        <div class="name">Doctor Name</div>
+                        <div class="profession">Data Scientist</div>
+                    </div>
+                    <div class="button">
+                        <button class="aboutMe">About Me</button>
+                        <button class="hireMe">Hire Me</button>
+                    </div>
+                </div>
+            </div>
+              
+             
+              
+              <!-- card 2 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="woman-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <a href="time.html"><button class="aboutMe">Make an appointment</button> </a>
+                          <!-- <button class="hireMe">Hire Me</button> -->
+                      </div>
+                  </div>
+              </div>
+             <!-- card 3 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="woman-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              
+              <!-- card 4 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="man-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              <!-- card 5 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="woman-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              <!-- card 6 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="woman-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              <!-- card 7 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="man-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              <!-- card 8 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="man-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              <!-- card 9 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="woman-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              <!-- card 10 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="woman-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              <!-- card 11 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="woman-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+              <!-- card 12 -->
+              <div class="card">
+                  <div class="card-content">
+                      <div class="avatar">
+                          <img src="woman-pic.svg" alt="Avatar">
+                      </div>
+                      <div class="name-profession">
+                          <div class="name">Doctor Name</div>
+                          <div class="profession">Data Scientist</div>
+                      </div>
+                      <div class="button">
+                          <button class="aboutMe">About Me</button>
+                          <button class="hireMe">Hire Me</button>
+                      </div>
+                  </div>
+              </div>
+             
+      </section>
+          
+         
+  </div>
+    
+    <script src="appointment.js"></script>     
+</body> 
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="profile.css" rel="stylesheet">
+</head>
+  <body>  
+
+    <header class="main-header">
+      <h2 class="logo">SyncWise</h2>
+      <div class="header-icons">
+          <a href="user.html"> <i class="fas fa-home"></i></a>
+          <a href="#"><i class="fas fa-bell"></i></a>
+          <a href="#"><i class="fa-solid fa-right-from-bracket"></i></a>
+      </div>
+  </header>
+  <div class="container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <h1>PROFILE</h1>
+      <i class="fas fa-user-circle"></i>
+       
+          <a href="#account" onclick="showContent('account')">Account</a>
+           <a href="#security" onclick="showContent('security')">Security</a>
+           <a href="#shelduing" onclick="showContent('shelduing')">Student Schedule</a>
+           <a href="#notifications" onclick="showContent('Notifications')">Notifications</a>
+           <a href="#plan" onclick="showContent('plan')">Student Plan</a>
+         
+    </aside>
+
+    </div>
+    <div class="content-wrapper">
+      <div id="account" class="content active account">
+          <h2>Account</h2>
+          <label>Username</label>
+        <input type="text" placeholder="Username">
+        <label>E-mail</label>
+        <input type="email" placeholder="Email">
+        <label>Phone Number</label>
+        <input type="text" placeholder="Phone Number">
+       <label>College</label>
+       <input type="text" placeholder="College">
+      <button class="edit-info"> <a href="#security">Edit Information</a></button>
+      </div>
+      <div id="security" class="content">
+          <h2>Security</h2>
+          <div class="sec-btn">
+              <div id="email" class="change active">
+                  <h2>Change E-mail</h2>
+                  <input type="email" placeholder="Enter New Email">
+                  
+                  <input class="btn1" type="submit" value="Change E-mail">
+              </div>
+              <div id="password" class="change">
+                  <h2>Change Password</h2>
+                  <input type="password" placeholder="Enter New Password">
+                  <input type="password" placeholder="Re-enter New Password">
+                  <input class="btn2" type="submit" value="Change Password">
+              </div>
+          </div>
+      </div>
+      <div id="shelduing" class="content">
+          <h2>Student Schedule</h2>
+          <p>Additional features and settings.</p>
+      </div>
+      <div id="Notifications" class="content">
+          <h2>Notifications</h2>
+          <p>kdkdjdj</p>
+      </div>
+          <div id="plan" class="content"> 
+              <h2>Student Plan</h2>
+              <p>uhdudh</p>
+          </div>
+          </div>
+<script src="profile.js"></script>
+</body>
+</html>

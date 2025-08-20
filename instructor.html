@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="instructor.css" rel="stylesheet">
+    <title>instructor</title>
+</head>
+<body>
+    <header class="main-header">
+        <h2 class="logo">SyncWise</h2>
+        <div class="header-icons">
+            <a href="#"><i class="fas fa-bell"></i></a>
+            <a href="profile.html"><i class="fas fa-user-circle"></i></a>
+            <a href="#"><i class="fa-solid fa-right-from-bracket"></i></a>
+        </div>
+    </header>
+  <div class="container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <ul>
+          <li><a href="#" id="myCourses-link">My Courses</a></li>
+          <li><a href="#" id="officehours-link">Office-Hours</a></li>
+          <li><a href="#" id="editOfficehours-link"> Edit Office-Hours</a></li>
+          <li><a href="#" id="reservations-link">Reservations </a></li>
+          
+         </ul>
+         
+    </aside>
+    <main class="main-content">
+        <!-- instructors courses -->
+        <section id="myCourses" class="active-section">
+            <div class="courses-section">
+              
+                <h1>My Courses</h1>
+                
+                <div class="cards-section">
+                    <div class="card">
+                        <div class="card-content">
+                            <h2>
+                                Numerical Analysis
+                            </h2>
+                            
+                            <p>Monday,Wednesday <br> 10:00 Am-11:30 Am <br> Location</p>
+                            
+                            
+                        </div>
+                    </div>
+        </section>
+        <!-- officehours section -->
+         <section id="officehours" class="hidden-section">
+            <h1 class="h1"> Office Hours (2024/2025 - First Semester)</h1>
+            <div class="officehours-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th><sub>Time</sub>\<sup>Day</sup></th>
+                            <th>Sunday</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                        </tr>
+                    </thead>
+                    <tbody id="schedule-body">
+                        <!-- Rows will be generated dynamically -->
+                    </tbody>
+                </table>
+            </div>
+         </section>
+         <section id="editOfficehours" class="hidden-section">
+             <h2>Edit Office Hours</h2>
+            <div class="edit-office-hours">
+                <div class="dropdown-container">
+                    <label for="weekday-select">Select a Day:</label>
+                    <select id="weekday-select">
+                        <option value="">-- Select Day --</option>
+                        <option value="Sunday">Sunday</option>
+                        <option value="Monday">Monday</option>
+                        <option value="Tuesday">Tuesday</option>
+                        <option value="Wednesday">Wednesday</option>
+                        <option value="Thursday">Thursday</option>
+                    </select>
+                </div>
+        
+                <div id="office-hours-container" class="hours-container hidden">
+                    <h3 id="selected-day-title"></h3>
+                    <table>
+                        <thead>
+                            <tr class="heading">
+                                <th>Time Slot</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="hours-table-body">
+                            <!-- Dynamic Rows -->
+                        </tbody>
+                    </table>
+                    <button class="save-btn" id="save-hours-btn">Save Changes</button>
+                </div>
+            </div>
+         </section>
+         <!-- instructors reservations -->
+          <section id="reservations" class="hidden-section">
+              <div class="reservationsection">
+              
+                
+                <table class="reservation-table" >
+                    <thead>
+                        <tr >
+                            <th>ID</th>
+                            <th>Student Name</th>
+                            <th>Day</th>
+                            <th>Start Time</th>
+                            <th>End Time</th>
+                            <th>Date</th>
+                            <th>Status</th>
+
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="card-row">
+                            <td >2</td>
+                            <td>Dania Albakri</td>
+                            <td>Saturday</td>
+                            <td>11:00-11:15</td>
+                            <td>11:00-11:15</td>
+                            <td>14/12/2024</td>
+                            <td><button class="approve-btn" >Approve</button>
+                            <button class="reject-btn" >Reject</button>
+
+                                </td>
+                               
+                        </tr>
+                        <tr class="card-row">
+                            <td >2</td>
+                            <td>Dania Albakri</td>
+                            <td>Saturday</td>
+                            <td>11:00-11:15</td>
+                            <td>11:00-11:15</td>
+                            <td>14/12/2024</td>
+                            <td><button class="approve-btn" >Approve</button>
+                            <button class="reject-btn" >Reject</button>
+
+                                </td>
+                               
+                        </tr>
+                        
+                    </tbody>
+                </table>
+                
+
+          </section>
+        </main>
+        </div>
+    <script src="instructor.js"></script>
+</body>
+</html>

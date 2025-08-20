@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #262338;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+}
+.main-header {
+    background-color: #262338;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000; /* Ensures the header stays on top */
+}
+
+.header-icons i{
+    color: #f1f2f6;
+    font-size: 20px;
+    margin-left: 20px;
+    
+}
+
+.header-icons i:hover {
+    color: #597aaf;
+}
+
+.logo{
+    /* left: -1000; */
+
+    color: #f1f2f6;
+   
+}
+.sidebar {
+    width: 250px !important; /* Fixed width */
+    background-color: #262338;
+    padding: 20px;
+    color: white;
+    position: fixed; /* Keeps the sidebar in place while scrolling */
+    top: 0; /* Align to the top */
+    left: 0; /* Align to the left */
+    height: 100vh; /* Full height of the viewport */
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+h1{
+    color: #fff;
+    padding: 10px;
+    margin-left: 25px;
+}
+.sidebar i{
+    color:#fff;
+    font-size:80px;
+    margin-left: 40px;
+}
+.sidebar a {
+    color: #fff;
+    padding: 20px 15px;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+}
+.sidebar a:hover{
+    color: #597aaf;
+}
+
+
+.content {
+    margin-left:  430px; 
+    margin-top: 66px;
+    padding: 0px;
+    display: none;
+   
+}
+
+.content.active {
+    display: block;
+}
+
+
+.account h2{
+    padding-bottom: 20px;
+}
+.vertical-line {
+    border: 2px solid #262338; 
+    height: 550px; 
+    margin-left: 20px; 
+}
+.content-wrapper{
+    padding: 20px;  
+    margin: 10px;
+    margin-left: -140px;
+    width: 90%;
+}
+ .content label{
+    font-weight: 500px;
+    color: #262338;
+ }
+ .content label, .content input {
+    margin-bottom: 10px; 
+    display: block;
+    border-radius: 20px;
+    width: 80%;
+}
+
+.content input {
+    padding: 8px;
+    border: solid #262338 1px;
+    box-sizing: border-box;
+}
+.edit-info{
+    background-color: #262338;
+   margin: 20px;
+   padding: 10px;
+   border-radius: 14px;
+}
+.edit-info a{
+    color: #dce1ed;
+    text-decoration: none;
+
+}
+.edit-info a:hover{
+    color: #597aaf;
+}
+.sec-btn{
+    display: flex;
+    flex-direction: column ;
+    margin: 20px;
+    padding: 30px;
+   
+}
+.btn1,.btn2{
+    background-color: #262338;
+    color: #d2d7e2;
+    font-size: 15px;
+}
+.btn1:hover{
+    cursor: pointer;
+    color: #597aaf;
+}
+.btn2:hover{
+    cursor: pointer;
+    color: #597aaf;
+}
+.change{
+    padding: 20px;
+}
+.change h2{
+    margin-bottom: 10px;
+}
+
+
+@media (min-width: 769px) {
+    .container {
+        flex-direction: row;
+     }
+
+    .sidebar {
+        width: 200px;
+    }
+
+    .content-wrapper {
+        margin-left: -140px;
+    }
+
+    .vertical-line {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+  
+    .container {
+        flex-direction: column; 
+        margin: 20px;
+        width: 100%;
+        height: auto; 
+    }
+
+    
+    .sidebar {
+        width: 100%;
+        display: flex;
+        flex-direction: row; 
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    .sidebar a {
+        font-size: 16px; 
+        padding: 10px;
+    }
+
+    .profile-img {
+        height: 70px;
+        margin-left: 0;
+    }
+
+    .content-wrapper {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    
+    .vertical-line {
+        display: none;
+    }
+
+   
+    .content {
+        padding: 10px;
+        margin: 10px;
+    }
+
+    /* Adjust form elements */
+    .content label, .content input {
+        width: 90%; 
+    }
+
+    .edit-info {
+        width: 80%; 
+        text-align: center;
+    }
+
+    .btn1, .btn2 {
+        font-size: 14px;
+        padding: 8px;
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .container{
+    
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+   
+    h1 {
+        font-size: 24px;
+        text-align: center;
+    }
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .sidebar a {
+        padding: 5px;
+        font-size: 18px;
+    }
+    .content-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .btn1, .btn2 {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    
+    .content input {
+        padding: 6px;
+        font-size: 14px;
+    }
+
+    
+        .profile-img {
+            width: auto;
+            margin-left: 15px;
+            height: 50px; 
+           
+        }}
+
+        
+
